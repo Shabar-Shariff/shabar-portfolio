@@ -1,0 +1,1 @@
+Place your background-removed portrait here and name it profile.png. The website already references this exact path.
